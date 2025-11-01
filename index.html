@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Smart Study Planner</h1>
+
+    <div class="input-section">
+      <input id="subject" type="text" placeholder="Enter Subject">
+      <input id="priority" type="number" placeholder="Priority (1-5)" min="1" max="5">
+      <button id="addSubjectBtn">Add Subject</button>
+    </div>
+
+    <div class="time-section">
+      <label>Study Hours/Day:</label>
+      <input id="hoursPerDay" type="number" value="4" min="1">
+      <button id="generateBtn">Generate Schedule</button>
+    </div>
+
+    <div class="schedule-section">
+      <h2>Your Weekly Schedule</h2>
+      <div id="scheduleTable"></div>
+      <button id="saveBtn">💾 Save</button>
+      <button id="printBtn">🖨️ Print</button>
+    </div>
+  </div>
+
+  <!-- ✅ Load JS in correct order -->
+  <script src="static/scripts/plannerService.js"></script>
+  <script src="static/scripts/uiService.js"></script>
+  <script src="static/scripts/main.js"></script>
+</body>
+</html>
